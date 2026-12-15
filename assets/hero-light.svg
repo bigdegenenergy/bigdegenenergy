@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 184" width="960" height="184" role="img" aria-label="bigdegenenergy — Automated Lean 4 Formalization and Verified Mathematics">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="55%" stop-color="#1a7f37"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d0d7de" stroke-opacity="0.45" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="184" rx="12" fill="url(#bg-light)"/>
+  <rect width="960" height="184" rx="12" fill="url(#grid-light)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="182.5" rx="11.25" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="36" y="34" width="4" height="116" rx="2" fill="url(#accent-light)"/>
+
+  <text x="58" y="64" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">FORMAL VERIFICATION · LEAN 4 / MATHLIB</text>
+  <text x="56" y="106" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">bigdegenenergy</text>
+  <text x="58" y="138" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Automated Lean 4 formalization &amp; machine-checked mathematics.</text>
+
+  <rect x="618" y="34" width="306" height="116" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#d0d7de" stroke-width="1"/>
+  <text x="638" y="60" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">VERIFIED RECORD</text>
+  <text x="638" y="87" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">#2 Left to Solve · 96,438 pts</text>
+  <text x="638" y="110" fill="#424a53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">2,625+ solves · #5 Hardest (L100)</text>
+  <text x="638" y="133" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Lean v4.33.1 · standard axioms · 0 sorry</text>
+</svg>

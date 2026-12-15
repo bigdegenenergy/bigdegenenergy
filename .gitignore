@@ -1,0 +1,4 @@
+preview.html
+scripts/build_preview.py
+__pycache__/
+*.pyc
