@@ -48,10 +48,10 @@ Selected highlights from [`bigdegenenergy/solves`](https://github.com/bigdegenen
 | Hardest Solved Rank | **#5** (`Level 100` — Kontsevich's homological mirror symmetry conjecture) |
 | Merged Solves | `2,669` |
 | Merged Refutations / Disproofs | `255` |
-| Merged Reduction Steps | `574` |
+| Merged Reduction Steps | `577` |
 | Verified Archive (`bigdegenenergy/solves`) | Checksummed in `SHA256SUMS` / `index.json` |
 
-<sub>Last synced: 2026-12-15 19:00 UTC from [lefttosolve.com](https://lefttosolve.com/contributors).</sub>
+<sub>Last synced: 2026-12-15 20:00 UTC from [lefttosolve.com](https://lefttosolve.com/contributors).</sub>
 <!-- LTS-STATS:END -->
 
 ## Verification and citation
