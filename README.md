@@ -44,14 +44,14 @@ Selected highlights from [`bigdegenenergy/solves`](https://github.com/bigdegenen
 <!-- LTS-STATS:START -->
 | Metric | Value |
 | --- | ---: |
-| Left to Solve Overall Rank | **#2** (`114,386` pts) |
+| Left to Solve Overall Rank | **#2** (`114,572` pts) |
 | Hardest Solved Rank | **#5** (`Level 100` — Kontsevich's homological mirror symmetry conjecture) |
-| Merged Solves | `3,828` |
-| Merged Refutations / Disproofs | `333` |
-| Merged Reduction Steps | `1,361` |
+| Merged Solves | `3,837` |
+| Merged Refutations / Disproofs | `335` |
+| Merged Reduction Steps | `1,367` |
 | Verified Archive (`bigdegenenergy/solves`) | Checksummed in `SHA256SUMS` / `index.json` |
 
-<sub>Last synced: 2026-12-21 16:00 UTC from [lefttosolve.com](https://lefttosolve.com/contributors).</sub>
+<sub>Last synced: 2026-12-21 17:00 UTC from [lefttosolve.com](https://lefttosolve.com/contributors).</sub>
 <!-- LTS-STATS:END -->
 
 ## Verification and citation
