@@ -25,7 +25,7 @@
 
   <rect x="618" y="34" width="306" height="116" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#d0d7de" stroke-width="1"/>
   <text x="638" y="60" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">VERIFIED RECORD</text>
-  <text x="638" y="87" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">#1 Left to Solve · 130,482 pts</text>
-  <text x="638" y="110" fill="#424a53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">5,896+ solves · #1 Hardest (L100)</text>
+  <text x="638" y="87" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">#1 Left to Solve · 130,669 pts</text>
+  <text x="638" y="110" fill="#424a53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">5,969+ solves · #1 Hardest (L100)</text>
   <text x="638" y="133" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Lean v4.33.1 · standard axioms · 0 sorry</text>
 </svg>
